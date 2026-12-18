@@ -1,0 +1,6 @@
+{
+  "name": "CreatorBridgeAI",
+  "description": "Discover. Connect. Create. The premier full-stack marketplace connecting brands and agencies with verified AI content creators for marketing campaigns.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

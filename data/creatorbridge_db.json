@@ -1,0 +1,956 @@
+{
+  "users": [
+    {
+      "id": "usr_brand_demo_01",
+      "email": "brand@pulsebrands.com",
+      "passwordHash": "440a521d63a996d01a9a6c83e8e3faebece6499d04c5b7b1356b75851c853de5f4095a33a7109c910ecc4588db9723eeff4a87d19f14164299bce620246234ae",
+      "salt": "737df62960deda49b0815c46c963fe34",
+      "name": "Sarah Jenkins",
+      "role": "brand",
+      "avatar": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=400&q=80",
+      "termsAccepted": true,
+      "termsAcceptedAt": "2026-09-12T18:03:45.316Z",
+      "termsVersion": "1.0-agency-guidelines",
+      "createdAt": "2026-09-12T18:03:45.316Z",
+      "updatedAt": "2026-10-12T18:03:45.316Z"
+    },
+    {
+      "id": "usr_creator_elena_01",
+      "email": "elena@rostova.ai",
+      "passwordHash": "1b1028bc71386ccdccdf12ffd8ffdedefccfcbe29499fd47b535a15b94a0073a5e09b95e30186aaa1569fddb41006938f8c9804aec78b4e9005f2e381019291f",
+      "salt": "baee2b4cd37dc5945318ce977754d134",
+      "name": "Elena Rostova",
+      "role": "creator",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=400&q=80",
+      "termsAccepted": true,
+      "termsAcceptedAt": "2026-09-12T18:03:45.316Z",
+      "termsVersion": "1.0-creator-terms",
+      "createdAt": "2026-09-12T18:03:45.316Z",
+      "updatedAt": "2026-10-12T18:03:45.316Z"
+    },
+    {
+      "id": "usr_creator_marcus_02",
+      "email": "marcus@hypervisual.ai",
+      "passwordHash": "97c6c76cb6c570dcfa8152d7ae2749cab43784e9859581911045af9c1eb9066b03cf6b7c00ded1e797cf7dc857c0d36bf1b6ef6c889bae4e61f7178172b61e5d",
+      "salt": "7d47675d8c659045608aa67cc0d01e8d",
+      "name": "Marcus Chen",
+      "role": "creator",
+      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=400&q=80",
+      "termsAccepted": true,
+      "termsAcceptedAt": "2026-09-12T18:03:45.316Z",
+      "termsVersion": "1.0-creator-terms",
+      "createdAt": "2026-09-12T18:03:45.316Z",
+      "updatedAt": "2026-10-12T18:03:45.316Z"
+    },
+    {
+      "id": "usr_creator_sofia_03",
+      "email": "sofia@lumina.studio",
+      "passwordHash": "f30e6ff04cc2ed37c8d44b3f5644894af4a37b99478d51d47f8d00df4d0e0157dc659e3f92e791945833a7626f0063a3397eaa503536cd635f4b495b28551e39",
+      "salt": "ac81a5f0259849b71dba6a9b42deeed4",
+      "name": "Sofia Rodriguez",
+      "role": "creator",
+      "avatar": "https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=400&q=80",
+      "termsAccepted": true,
+      "termsAcceptedAt": "2026-09-12T18:03:45.316Z",
+      "termsVersion": "1.0-creator-terms",
+      "createdAt": "2026-09-12T18:03:45.316Z",
+      "updatedAt": "2026-10-12T18:03:45.316Z"
+    },
+    {
+      "id": "usr_creator_jaxson_04",
+      "email": "jaxson@vancevfx.io",
+      "passwordHash": "b3fa2a95c009fc39f9b7ace6faddc4171056c1c8827257e5bab36dbf66703d494df1664289e7b36a6d2b0d7e2eaaa1c7a4218e356e43375f0aac4564da981e62",
+      "salt": "b813dd3158c0c0dd034cbedab12538d1",
+      "name": "Jaxson Vance",
+      "role": "creator",
+      "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=400&q=80",
+      "termsAccepted": true,
+      "termsAcceptedAt": "2026-09-12T18:03:45.316Z",
+      "termsVersion": "1.0-creator-terms",
+      "createdAt": "2026-09-12T18:03:45.316Z",
+      "updatedAt": "2026-10-12T18:03:45.316Z"
+    }
+  ],
+  "sessions": [
+    {
+      "token": "e0d0b602a56d038ecb721666854c4a8214073954ca5f387670fd511176505862",
+      "userId": "usr_brand_demo_01",
+      "createdAt": "2026-10-12T18:13:09.101Z",
+      "expiresAt": "2026-10-26T18:13:09.101Z"
+    },
+    {
+      "token": "a90a90691208257279295a3913ee123dde70b9a4782ba827b6bf6346f733376c",
+      "userId": "usr_creator_elena_01",
+      "createdAt": "2026-10-12T18:13:17.168Z",
+      "expiresAt": "2026-10-26T18:13:17.168Z"
+    },
+    {
+      "token": "b7405e9720ff19dea1b3441aed97b89b68aec5835fd9b0ca2ccd67d96ddfdb04",
+      "userId": "usr_creator_marcus_02",
+      "createdAt": "2026-10-12T18:13:30.671Z",
+      "expiresAt": "2026-10-26T18:13:30.671Z"
+    }
+  ],
+  "passwordResets": [],
+  "creatorProfiles": [
+    {
+      "userId": "usr_creator_elena_01",
+      "username": "elenarostova",
+      "displayName": "Elena Rostova",
+      "headline": "Haute Couture & Luxury Brand AI Visualist | Runway Gen-3 & Midjourney Master",
+      "bio": "Award-winning creative director blending editorial fashion sensibility with state-of-the-art diffusion models and motion synthesis. Specializing in luxury apparel, cosmetics campaigns, and digital avatar lookbooks.",
+      "location": "Paris, France / Remote",
+      "languages": [
+        "English",
+        "French",
+        "Russian"
+      ],
+      "website": "https://elenarostova.ai",
+      "socialLinks": {
+        "instagram": "https://instagram.com",
+        "twitter": "https://x.com",
+        "portfolio": "https://behance.net"
+      },
+      "categories": [
+        "Fashion & Luxury",
+        "Cosmetics & Beauty",
+        "Editorial Imagery"
+      ],
+      "skills": [
+        "AI Image Synthesis",
+        "AI Video Generation",
+        "Virtual Human Lookbooks",
+        "High-End Retouching",
+        "Color Grading"
+      ],
+      "tools": [
+        "Runway Gen-3",
+        "Midjourney v6",
+        "ComfyUI",
+        "Photoshop",
+        "Premiere Pro"
+      ],
+      "experienceYears": 4,
+      "availability": "available_now",
+      "preferredBudgetMin": 1200,
+      "preferredBudgetCurrency": "USD",
+      "isPublished": true,
+      "isVerified": true,
+      "contactPrivacy": "public",
+      "creatorProActive": true,
+      "rating": 4.95,
+      "reviewCount": 18,
+      "projectsCompleted": 24,
+      "createdAt": "2026-09-12T18:03:45.316Z",
+      "updatedAt": "2026-10-12T18:03:45.316Z"
+    },
+    {
+      "userId": "usr_creator_marcus_02",
+      "username": "marcuschen",
+      "displayName": "Marcus Chen",
+      "headline": "3D Hyper-Realistic Tech Hardware & SaaS Product Visuals | Luma & Kling AI",
+      "bio": "Industrial design engineer turned generative AI artist. I construct hyper-detailed 3D-feel product launch teasers, futuristic gadget showcases, and SaaS interface visualization videos that drive pre-orders.",
+      "location": "San Francisco, CA",
+      "languages": [
+        "English",
+        "Mandarin"
+      ],
+      "website": "https://marcuschen.design",
+      "socialLinks": {
+        "twitter": "https://x.com",
+        "linkedin": "https://linkedin.com"
+      },
+      "categories": [
+        "Tech & Hardware",
+        "SaaS & Web3",
+        "Automotive"
+      ],
+      "skills": [
+        "Product Visualization",
+        "AI Kinetic Teasers",
+        "Photorealistic Lighting",
+        "Sound Design"
+      ],
+      "tools": [
+        "Kling AI",
+        "Midjourney v6",
+        "Blender",
+        "ElevenLabs",
+        "After Effects"
+      ],
+      "experienceYears": 5,
+      "availability": "available_now",
+      "preferredBudgetMin": 1500,
+      "preferredBudgetCurrency": "USD",
+      "isPublished": true,
+      "isVerified": true,
+      "contactPrivacy": "public",
+      "creatorProActive": true,
+      "rating": 5,
+      "reviewCount": 1,
+      "projectsCompleted": 20,
+      "createdAt": "2026-09-12T18:03:45.316Z",
+      "updatedAt": "2026-10-12T18:03:45.316Z"
+    },
+    {
+      "userId": "usr_creator_sofia_03",
+      "username": "sofiarodriguez",
+      "displayName": "Sofia Rodriguez",
+      "headline": "High-Converting AI UGC Ads & Social Media Video Creator | TikTok & Meta Specialist",
+      "bio": "Generating authentic, viral UGC-style AI videos that out-perform traditional influencer content on Meta and TikTok ads. Custom synthetic avatars, dynamic pacing, and native voiceovers.",
+      "location": "Austin, TX",
+      "languages": [
+        "English",
+        "Spanish"
+      ],
+      "website": "https://sofiaugc.ai",
+      "socialLinks": {
+        "instagram": "https://instagram.com",
+        "twitter": "https://x.com"
+      },
+      "categories": [
+        "UGC & Social Ads",
+        "Food & Beverage",
+        "Health & Wellness"
+      ],
+      "skills": [
+        "AI UGC Video Ads",
+        "Synthetic Avatars",
+        "Direct Response Scripting",
+        "Multi-variant Testing Packs"
+      ],
+      "tools": [
+        "HeyGen",
+        "Runway Gen-3",
+        "ElevenLabs",
+        "CapCut Pro",
+        "Midjourney v6"
+      ],
+      "experienceYears": 3,
+      "availability": "available_now",
+      "preferredBudgetMin": 800,
+      "preferredBudgetCurrency": "USD",
+      "isPublished": true,
+      "isVerified": true,
+      "contactPrivacy": "public",
+      "creatorProActive": false,
+      "rating": 4.92,
+      "reviewCount": 22,
+      "projectsCompleted": 31,
+      "createdAt": "2026-09-12T18:03:45.316Z",
+      "updatedAt": "2026-10-12T18:03:45.316Z"
+    },
+    {
+      "userId": "usr_creator_jaxson_04",
+      "username": "jaxsonvance",
+      "displayName": "Jaxson Vance",
+      "headline": "Cinematic Game Worlds, Sci-Fi VFX & Dark Fantasy Visuals",
+      "bio": "Creating immersive game concept key art, cinematic game trailers, character lore videos, and VFX environments for indie publishers and entertainment studios.",
+      "location": "Vancouver, Canada",
+      "languages": [
+        "English"
+      ],
+      "website": "https://vancevfx.io",
+      "socialLinks": {
+        "portfolio": "https://artstation.com",
+        "youtube": "https://youtube.com"
+      },
+      "categories": [
+        "Gaming & Esports",
+        "Entertainment & Film",
+        "Sci-Fi & Fantasy"
+      ],
+      "skills": [
+        "Cinematic Concept Art",
+        "World Building",
+        "Motion Synthesis",
+        "Soundtrack Mixing"
+      ],
+      "tools": [
+        "ComfyUI",
+        "Sora Preview",
+        "Kling AI",
+        "DaVinci Resolve"
+      ],
+      "experienceYears": 4,
+      "availability": "available_soon",
+      "preferredBudgetMin": 2000,
+      "preferredBudgetCurrency": "USD",
+      "isPublished": true,
+      "isVerified": true,
+      "contactPrivacy": "public",
+      "creatorProActive": true,
+      "rating": 4.9,
+      "reviewCount": 9,
+      "projectsCompleted": 12,
+      "createdAt": "2026-09-12T18:03:45.316Z",
+      "updatedAt": "2026-10-12T18:03:45.316Z"
+    }
+  ],
+  "portfolioProjects": [
+    {
+      "id": "port_elena_01",
+      "creatorId": "usr_creator_elena_01",
+      "title": "Aura Silk: Fall Haute Couture Campaign",
+      "description": "Full AI-generated editorial fashion campaign capturing lightweight silk garments in sculptural desert architecture under golden hour light.",
+      "category": "Fashion & Luxury",
+      "industry": "Apparel & Accessories",
+      "coverImage": "https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=800&q=80",
+      "mediaUrl": "https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=1200&q=80",
+      "mediaType": "image",
+      "clientBrief": "Create 12 high-fashion editorial stills conveying sustainable luxury and fluid textiles without costly location scouting.",
+      "toolsUsed": [
+        "Midjourney v6",
+        "ComfyUI (custom LoRA)",
+        "Adobe Photoshop"
+      ],
+      "deliverablesSummary": "12 8K high-resolution billboard & magazine ready assets with matching color palettes.",
+      "metricsOrResults": "Featured in digital lookbook with 40% reduction in campaign production turnaround time.",
+      "createdAt": "2026-09-12T18:03:45.316Z"
+    },
+    {
+      "id": "port_elena_02",
+      "creatorId": "usr_creator_elena_01",
+      "title": "Luminaire Botanical Perfume Launch Film",
+      "description": "Cinematic 30-second macro video sequence exploring blooming crystalline flora and organic mist droplets for a niche fragrance maison.",
+      "category": "Cosmetics & Beauty",
+      "industry": "Fragrance & Skincare",
+      "coverImage": "https://images.unsplash.com/photo-1615397349754-cfa2066a298e?auto=format&fit=crop&w=800&q=80",
+      "mediaUrl": "https://images.unsplash.com/photo-1615397349754-cfa2066a298e?auto=format&fit=crop&w=1200&q=80",
+      "mediaType": "video",
+      "clientBrief": "Visualize the intoxicating scent notes of rare night-blooming jasmine through fluid particle motion and ethereal transitions.",
+      "toolsUsed": [
+        "Runway Gen-3 Alpha",
+        "Midjourney v6",
+        "Premiere Pro"
+      ],
+      "deliverablesSummary": "30s master commercial (4K 16:9) + 3x 10s social cutdowns (9:16 vertical).",
+      "metricsOrResults": "Generated 1.8M organic views across Instagram Reels & TikTok.",
+      "createdAt": "2026-09-12T18:03:45.316Z"
+    },
+    {
+      "id": "port_marcus_01",
+      "creatorId": "usr_creator_marcus_02",
+      "title": "Apex Audio X1: Next-Gen Spatial Earphones Teaser",
+      "description": "Futuristic product explosion and acoustic internal cavity animation demonstrating titanium drivers and acoustic dampening.",
+      "category": "Tech & Hardware",
+      "industry": "Consumer Electronics",
+      "coverImage": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=800&q=80",
+      "mediaUrl": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=1200&q=80",
+      "mediaType": "image",
+      "clientBrief": "Showcase precision engineering and acoustic superiority before final physical factory tooling was finished.",
+      "toolsUsed": [
+        "Kling AI",
+        "Blender",
+        "ComfyUI",
+        "After Effects"
+      ],
+      "deliverablesSummary": "Product beauty shots, schematic overlay renders, and a 20-second kinetic teaser video.",
+      "metricsOrResults": "Kickstarter campaign surpassed funding target by 340% within 48 hours.",
+      "createdAt": "2026-09-12T18:03:45.316Z"
+    },
+    {
+      "id": "port_sofia_01",
+      "creatorId": "usr_creator_sofia_03",
+      "title": "Koa Hydration Electrolytes: Direct-Response Ad Pack",
+      "description": "A suite of 6 UGC-style testimonial ads featuring realistic synthetic athletic avatars testing electrolyte replenishment post-workout.",
+      "category": "UGC & Social Ads",
+      "industry": "Health & Supplements",
+      "coverImage": "https://images.unsplash.com/photo-1517838277536-f5f99be501cd?auto=format&fit=crop&w=800&q=80",
+      "mediaUrl": "https://images.unsplash.com/photo-1517838277536-f5f99be501cd?auto=format&fit=crop&w=1200&q=80",
+      "mediaType": "video",
+      "clientBrief": "Produce authentic-feeling organic UGC videos with dynamic captions and hooks to test on TikTok Spark Ads.",
+      "toolsUsed": [
+        "HeyGen",
+        "Runway Gen-3",
+        "ElevenLabs",
+        "CapCut Pro"
+      ],
+      "deliverablesSummary": "6x 20s vertical (9:16) videos with 3 hook variations each (18 iterations total).",
+      "metricsOrResults": "Achieved a $1.42 ROAS increase and reduced customer acquisition cost by 28%.",
+      "createdAt": "2026-09-12T18:03:45.316Z"
+    }
+  ],
+  "creatorServices": [
+    {
+      "id": "srv_elena_01",
+      "creatorId": "usr_creator_elena_01",
+      "title": "Editorial AI Lookbook & Campaign Stills (10 Assets)",
+      "description": "Complete high-fashion or product shoot with 10 photorealistic 8K imagery assets, tailored color grade, and multi-format crops for web and print.",
+      "startingPrice": 1250,
+      "currency": "USD",
+      "deliveryDays": 5,
+      "revisionLimit": 3,
+      "deliverablesIncluded": [
+        "10x Master 8K Stills",
+        "Full Commercial License",
+        "Raw Upscaled PNGs",
+        "Color Palette Guide"
+      ],
+      "active": true
+    },
+    {
+      "id": "srv_elena_02",
+      "creatorId": "usr_creator_elena_01",
+      "title": "Cinematic 30s Brand Motion Teaser",
+      "description": "Seamless AI video generation with custom visual continuity, ambient sound design, and commercial grade typography.",
+      "startingPrice": 2400,
+      "currency": "USD",
+      "deliveryDays": 7,
+      "revisionLimit": 2,
+      "deliverablesIncluded": [
+        "1x 30s 4K Video (16:9)",
+        "2x 15s Cutdowns (9:16)",
+        "Licensed Sound Effects",
+        "Pro Color Grade"
+      ],
+      "active": true
+    },
+    {
+      "id": "srv_marcus_01",
+      "creatorId": "usr_creator_marcus_02",
+      "title": "Tech Product Launch Showcase (3D AI Visualization)",
+      "description": "Photorealistic hardware rendering and kinetic turntable video showcase of consumer tech, gadgets, or industrial designs.",
+      "startingPrice": 1800,
+      "currency": "USD",
+      "deliveryDays": 6,
+      "revisionLimit": 2,
+      "deliverablesIncluded": [
+        "6x 4K Angle Stills",
+        "1x 20s Kinetic Teaser",
+        "Transparent Background Passes"
+      ],
+      "active": true
+    },
+    {
+      "id": "srv_sofia_01",
+      "creatorId": "usr_creator_sofia_03",
+      "title": "UGC High-Converting TikTok/Reels Video Ad Pack (4 Videos)",
+      "description": "4 direct-response style AI UGC videos with synthetic avatars, authentic hooks, on-screen captions, and trend-aligned pacing.",
+      "startingPrice": 850,
+      "currency": "USD",
+      "deliveryDays": 4,
+      "revisionLimit": 2,
+      "deliverablesIncluded": [
+        "4x 9:16 Vertical Video Ads",
+        "Custom Hook Variations",
+        "Hardcoded & SRT Captions"
+      ],
+      "active": true
+    }
+  ],
+  "brandProfiles": [
+    {
+      "userId": "usr_brand_demo_01",
+      "companyName": "Pulse Commerce & Media",
+      "industry": "E-commerce & Consumer Brands",
+      "companySize": "50-200 employees",
+      "website": "https://pulsebrands.example.com",
+      "bio": "Direct-to-consumer agency scaling global brands with high-conversion visual marketing and cutting-edge creator collaborations.",
+      "location": "New York, NY",
+      "logo": "https://images.unsplash.com/photo-1560179707-f14e90ef3623?auto=format&fit=crop&w=300&q=80",
+      "verified": true,
+      "totalCampaigns": 4,
+      "updatedAt": "2026-10-12T18:03:45.316Z"
+    }
+  ],
+  "campaignInvitations": [
+    {
+      "id": "inv_1791828803870_jb3g",
+      "brandId": "usr_brand_demo_01",
+      "creatorId": "usr_creator_marcus_02",
+      "brandName": "Pulse Commerce & Media",
+      "creatorName": "Marcus Chen",
+      "title": "Autonomous EV Teaser Stills",
+      "personalizedMessage": "",
+      "productDescription": "",
+      "campaignObjective": "",
+      "targetAudience": "",
+      "creativeBrief": "High-contrast dark-mode industrial renders with neon accents",
+      "deliverablesList": [
+        {
+          "id": "del_1791828803870_0",
+          "title": "Hero Angle 4K",
+          "format": "PNG 4K",
+          "quantity": 1,
+          "notes": "Glossy reflections"
+        }
+      ],
+      "budget": 1850,
+      "currency": "USD",
+      "deadline": "2026-10-26T18:13:23.870Z",
+      "licensing": "Digital Commercial (1 Year)",
+      "usageRights": "Organic & Paid Digital Media",
+      "revisionAllowance": 2,
+      "confidentialityNda": false,
+      "status": "active_project",
+      "proposalHistory": [
+        {
+          "actorRole": "brand",
+          "actorName": "Pulse Commerce & Media",
+          "action": "Sent campaign invitation to creator",
+          "timestamp": "2026-10-12T18:13:23.870Z",
+          "budget": 1600,
+          "deadline": "2026-10-26T18:13:23.870Z",
+          "notes": "Initial proposal submitted."
+        },
+        {
+          "actorRole": "creator",
+          "actorName": "Marcus Chen",
+          "action": "Submitted counter-proposal: $1850 USD",
+          "timestamp": "2026-10-12T18:13:35.381Z",
+          "budget": 1850,
+          "deadline": "2026-10-26T18:13:23.870Z",
+          "notes": "Requesting 1850 for multi-angle neon shader passes"
+        },
+        {
+          "actorRole": "brand",
+          "actorName": "Pulse Commerce & Media",
+          "action": "Brand accepted creator counter-proposal and finalized agreement",
+          "timestamp": "2026-10-12T18:13:40.911Z",
+          "budget": 1850,
+          "deadline": "2026-10-26T18:13:23.870Z",
+          "notes": "Final terms mutually locked."
+        }
+      ],
+      "createdAt": "2026-10-12T18:13:23.870Z",
+      "updatedAt": "2026-10-12T18:13:40.911Z",
+      "counterProposal": {
+        "counterBudget": 1850,
+        "counterDeadline": "2026-10-26T18:13:23.870Z",
+        "counterRevisions": 2,
+        "notes": "Requesting 1850 for multi-angle neon shader passes",
+        "proposedAt": "2026-10-12T18:13:35.381Z",
+        "status": "accepted"
+      },
+      "agreementSnapshot": {
+        "agreedBudget": 1850,
+        "agreedCurrency": "USD",
+        "agreedDeadline": "2026-10-26T18:13:23.870Z",
+        "agreedDeliverables": [
+          {
+            "id": "del_1791828803870_0",
+            "title": "Hero Angle 4K",
+            "format": "PNG 4K",
+            "quantity": 1,
+            "notes": "Glossy reflections"
+          }
+        ],
+        "agreedLicensing": "Digital Commercial (1 Year)",
+        "agreedRevisions": 2,
+        "agreedNda": false,
+        "agreedAt": "2026-10-12T18:13:40.911Z",
+        "brandApproved": true,
+        "creatorApproved": true
+      },
+      "projectId": "proj_1791828820911_ecsd"
+    },
+    {
+      "id": "inv_comp_seed_01",
+      "brandId": "usr_brand_demo_01",
+      "creatorId": "usr_creator_elena_01",
+      "brandName": "Pulse Commerce & Media",
+      "creatorName": "Elena Rostova",
+      "title": "SS26 Mineral Clay Skincare Commercial Visuals",
+      "personalizedMessage": "Hi Elena, your editorial aesthetic is stunning. We want to collaborate on our upcoming mineral skincare line.",
+      "productDescription": "Mineral Clay Detox Gel & Marine Hydration Mist",
+      "campaignObjective": "Create aspirational, tranquil imagery highlighting natural mineral minerals and water tension for Q2 launch.",
+      "targetAudience": "Skincare enthusiasts aged 24-40 looking for clean science-backed beauty.",
+      "creativeBrief": "Macro botanical textures, morning dew drops on porcelain skin, warm natural backlight.",
+      "deliverablesList": [
+        {
+          "id": "del_1",
+          "title": "Hero Bottle Macro Image",
+          "format": "PNG 8K",
+          "quantity": 1,
+          "notes": "Focus on bottle label & water droplets"
+        },
+        {
+          "id": "del_2",
+          "title": "Skincare Application Still",
+          "format": "PNG 8K",
+          "quantity": 2,
+          "notes": "Natural skin texture, no plastic look"
+        },
+        {
+          "id": "del_3",
+          "title": "15s Ambient Mood Video",
+          "format": "MP4 4K 9:16",
+          "quantity": 1,
+          "notes": "Gentle mist and kinetic flow"
+        }
+      ],
+      "budget": 1800,
+      "currency": "USD",
+      "deadline": "2026-10-02T18:03:45.317Z",
+      "licensing": "Digital Commercial (1 Year)",
+      "usageRights": "Paid Social Ads, Web Storefront, Newsletter",
+      "revisionAllowance": 2,
+      "confidentialityNda": true,
+      "status": "active_project",
+      "proposalHistory": [
+        {
+          "actorRole": "brand",
+          "actorName": "Sarah Jenkins",
+          "action": "Sent initial campaign invitation",
+          "timestamp": "2026-09-17T18:03:45.317Z",
+          "budget": 1800,
+          "deadline": "2026-10-02T18:03:45.317Z",
+          "notes": "Standard 2-week turnaround requested."
+        },
+        {
+          "actorRole": "creator",
+          "actorName": "Elena Rostova",
+          "action": "Accepted invitation without modifications",
+          "timestamp": "2026-09-18T18:03:45.317Z",
+          "budget": 1800,
+          "deadline": "2026-10-02T18:03:45.317Z",
+          "notes": "Excited to begin production."
+        }
+      ],
+      "agreementSnapshot": {
+        "agreedBudget": 1800,
+        "agreedCurrency": "USD",
+        "agreedDeadline": "2026-10-02T18:03:45.317Z",
+        "agreedDeliverables": [
+          {
+            "id": "del_1",
+            "title": "Hero Bottle Macro Image",
+            "format": "PNG 8K",
+            "quantity": 1,
+            "notes": "Focus on bottle label & water droplets"
+          },
+          {
+            "id": "del_2",
+            "title": "Skincare Application Still",
+            "format": "PNG 8K",
+            "quantity": 2,
+            "notes": "Natural skin texture, no plastic look"
+          },
+          {
+            "id": "del_3",
+            "title": "15s Ambient Mood Video",
+            "format": "MP4 4K 9:16",
+            "quantity": 1,
+            "notes": "Gentle mist and kinetic flow"
+          }
+        ],
+        "agreedLicensing": "Digital Commercial (1 Year)",
+        "agreedRevisions": 2,
+        "agreedNda": true,
+        "agreedAt": "2026-09-18T18:03:45.317Z",
+        "brandApproved": true,
+        "creatorApproved": true
+      },
+      "projectId": "proj_comp_seed_01",
+      "createdAt": "2026-09-17T18:03:45.317Z",
+      "updatedAt": "2026-10-02T18:03:45.317Z"
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj_1791828820911_ecsd",
+      "invitationId": "inv_1791828803870_jb3g",
+      "brandId": "usr_brand_demo_01",
+      "creatorId": "usr_creator_marcus_02",
+      "brandName": "Pulse Commerce & Media",
+      "creatorName": "Marcus Chen",
+      "title": "Autonomous EV Teaser Stills",
+      "agreedTerms": {
+        "budget": 1850,
+        "currency": "USD",
+        "deadline": "2026-10-26T18:13:23.870Z",
+        "licensing": "Digital Commercial (1 Year)",
+        "revisionsMax": 2,
+        "nda": false,
+        "creativeBrief": "High-contrast dark-mode industrial renders with neon accents"
+      },
+      "deliverables": [
+        {
+          "id": "del_1791828803870_0",
+          "title": "Hero Angle 4K",
+          "format": "PNG 4K",
+          "quantity": 1,
+          "notes": "Glossy reflections",
+          "status": "approved",
+          "submissions": [
+            {
+              "version": 1,
+              "fileUrl": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=1200&q=80",
+              "fileName": "ev_teaser_render_v1.png",
+              "notes": "Rendered with 4K specular reflections per brief.",
+              "submittedAt": "2026-10-12T18:13:49.675Z",
+              "status": "approved",
+              "feedback": "Render reflections match our styleguide perfectly. Approved!",
+              "feedbackAt": "2026-10-12T18:13:57.916Z"
+            }
+          ]
+        }
+      ],
+      "status": "completed",
+      "startedAt": "2026-10-12T18:13:40.911Z",
+      "workNotes": [
+        {
+          "id": "note_1791828820911",
+          "authorRole": "brand",
+          "authorName": "Pulse Commerce & Media",
+          "message": "Campaign terms agreed and active project initiated. Deliverable workspace is ready.",
+          "timestamp": "2026-10-12T18:13:40.911Z"
+        },
+        {
+          "id": "note_1791828829675",
+          "authorRole": "creator",
+          "authorName": "Marcus Chen",
+          "message": "Submitted Version 1 for deliverable: \"Hero Angle 4K\".",
+          "timestamp": "2026-10-12T18:13:49.675Z"
+        },
+        {
+          "id": "note_1791828837916",
+          "authorRole": "brand",
+          "authorName": "Pulse Commerce & Media",
+          "message": "Approved deliverable: \"Hero Angle 4K\".",
+          "timestamp": "2026-10-12T18:13:57.916Z"
+        },
+        {
+          "id": "note_1791828841613",
+          "authorRole": "brand",
+          "authorName": "Pulse Commerce & Media",
+          "message": "All deliverables verified and approved. Project marked as COMPLETED.",
+          "timestamp": "2026-10-12T18:14:01.613Z"
+        }
+      ],
+      "hasReview": true,
+      "completedAt": "2026-10-12T18:14:01.613Z"
+    },
+    {
+      "id": "proj_comp_seed_01",
+      "invitationId": "inv_comp_seed_01",
+      "brandId": "usr_brand_demo_01",
+      "creatorId": "usr_creator_elena_01",
+      "brandName": "Pulse Commerce & Media",
+      "creatorName": "Elena Rostova",
+      "title": "SS26 Mineral Clay Skincare Commercial Visuals",
+      "agreedTerms": {
+        "budget": 1800,
+        "currency": "USD",
+        "deadline": "2026-10-02T18:03:45.317Z",
+        "licensing": "Digital Commercial (1 Year)",
+        "revisionsMax": 2,
+        "nda": true,
+        "creativeBrief": "Macro botanical textures, morning dew drops on porcelain skin, warm natural backlight."
+      },
+      "deliverables": [
+        {
+          "id": "del_1",
+          "title": "Hero Bottle Macro Image",
+          "format": "PNG 8K",
+          "quantity": 1,
+          "notes": "Focus on bottle label & water droplets",
+          "status": "approved",
+          "submissions": [
+            {
+              "version": 1,
+              "fileUrl": "https://images.unsplash.com/photo-1615397349754-cfa2066a298e?auto=format&fit=crop&w=1200&q=80",
+              "fileName": "hero_bottle_macro_v1.png",
+              "notes": "Initial high-res render with studio illumination.",
+              "submittedAt": "2026-09-24T18:03:45.317Z",
+              "feedback": "Looks brilliant, approved right away!",
+              "feedbackAt": "2026-09-25T18:03:45.317Z",
+              "status": "approved"
+            }
+          ]
+        },
+        {
+          "id": "del_2",
+          "title": "Skincare Application Still",
+          "format": "PNG 8K",
+          "quantity": 2,
+          "notes": "Natural skin texture, no plastic look",
+          "status": "approved",
+          "submissions": [
+            {
+              "version": 1,
+              "fileUrl": "https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=1200&q=80",
+              "fileName": "application_macro_v1.png",
+              "notes": "First proof of application texture.",
+              "submittedAt": "2026-09-24T18:03:45.317Z",
+              "feedback": "Please make the dew slightly warmer in tone.",
+              "feedbackAt": "2026-09-25T18:03:45.317Z",
+              "status": "revision_requested"
+            },
+            {
+              "version": 2,
+              "fileUrl": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1200&q=80",
+              "fileName": "application_macro_v2_warm.png",
+              "notes": "Adjusted color grade and warmer rim lighting per request.",
+              "submittedAt": "2026-09-27T18:03:45.317Z",
+              "feedback": "Perfect tone match. Approved.",
+              "feedbackAt": "2026-09-28T18:03:45.317Z",
+              "status": "approved"
+            }
+          ]
+        },
+        {
+          "id": "del_3",
+          "title": "15s Ambient Mood Video",
+          "format": "MP4 4K 9:16",
+          "quantity": 1,
+          "notes": "Gentle mist and kinetic flow",
+          "status": "approved",
+          "submissions": [
+            {
+              "version": 1,
+              "fileUrl": "https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=1200&q=80",
+              "fileName": "ambient_mist_vertical_v1.mp4",
+              "notes": "Vertical 9:16 render with custom subtle audio hum.",
+              "submittedAt": "2026-09-28T18:03:45.317Z",
+              "feedback": "Exceptional quality. Approved for campaign.",
+              "feedbackAt": "2026-09-30T18:03:45.317Z",
+              "status": "approved"
+            }
+          ]
+        }
+      ],
+      "status": "completed",
+      "startedAt": "2026-09-18T18:03:45.317Z",
+      "completedAt": "2026-09-30T18:03:45.317Z",
+      "workNotes": [
+        {
+          "id": "note_1",
+          "authorRole": "brand",
+          "authorName": "Sarah Jenkins",
+          "message": "Welcome aboard Elena! All creative references are also attached to the brief.",
+          "timestamp": "2026-09-18T18:03:45.317Z"
+        },
+        {
+          "id": "note_2",
+          "authorRole": "creator",
+          "authorName": "Elena Rostova",
+          "message": "Thank you Sarah! Generating initial style frames today.",
+          "timestamp": "2026-09-19T18:03:45.317Z"
+        }
+      ],
+      "hasReview": true
+    }
+  ],
+  "reviews": [
+    {
+      "id": "rev_1791828847541_dwlo",
+      "projectId": "proj_1791828820911_ecsd",
+      "brandId": "usr_brand_demo_01",
+      "creatorId": "usr_creator_marcus_02",
+      "brandName": "Pulse Commerce & Media",
+      "creatorName": "Marcus Chen",
+      "rating": 5,
+      "title": "Outstanding photorealistic tech automotive renders",
+      "comment": "Marcus delivered exceptional specular highlight rendering and rapid turnaround on our autonomous EV hero assets. Highly recommended.",
+      "campaignType": "Tech & Hardware",
+      "createdAt": "2026-10-12T18:14:07.541Z"
+    },
+    {
+      "id": "rev_elena_seed_01",
+      "projectId": "proj_comp_seed_01",
+      "brandId": "usr_brand_demo_01",
+      "creatorId": "usr_creator_elena_01",
+      "brandName": "Pulse Commerce & Media",
+      "creatorName": "Elena Rostova",
+      "rating": 5,
+      "title": "Flawless aesthetic execution and rapid revisions",
+      "comment": "Elena delivered campaign stills that genuinely look like an 8-person crew spent days on location. The organic skin detail and subtle lighting matched our brief precisely. Will definitely hire again.",
+      "campaignType": "Cosmetics & Beauty",
+      "createdAt": "2026-10-01T18:03:45.317Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "notif_1791828847541_p30nf",
+      "userId": "usr_creator_marcus_02",
+      "title": "New 5-Star Review!",
+      "message": "Pulse Commerce & Media reviewed \"Autonomous EV Teaser Stills\": \"Outstanding photorealistic tech automotive renders\".",
+      "type": "review",
+      "link": "/reviews",
+      "read": false,
+      "createdAt": "2026-10-12T18:14:07.541Z"
+    },
+    {
+      "id": "notif_1791828841613_iu2e4",
+      "userId": "usr_creator_marcus_02",
+      "title": "Project Completed!",
+      "message": "Pulse Commerce & Media marked \"Autonomous EV Teaser Stills\" as completed. Great job!",
+      "type": "approval",
+      "link": "/projects/proj_1791828820911_ecsd",
+      "read": false,
+      "createdAt": "2026-10-12T18:14:01.613Z"
+    },
+    {
+      "id": "notif_1791828837916_yorqh",
+      "userId": "usr_creator_marcus_02",
+      "title": "Deliverable Approved!",
+      "message": "Pulse Commerce & Media approved \"Hero Angle 4K\".",
+      "type": "approval",
+      "link": "/projects/proj_1791828820911_ecsd",
+      "read": false,
+      "createdAt": "2026-10-12T18:13:57.916Z"
+    },
+    {
+      "id": "notif_1791828829675_o167o",
+      "userId": "usr_brand_demo_01",
+      "title": "Deliverable Submitted for Review",
+      "message": "Marcus Chen submitted v1 of \"Hero Angle 4K\" for project \"Autonomous EV Teaser Stills\".",
+      "type": "submission",
+      "link": "/projects/proj_1791828820911_ecsd",
+      "read": false,
+      "createdAt": "2026-10-12T18:13:49.675Z"
+    },
+    {
+      "id": "notif_1791828820911_xvovc",
+      "userId": "usr_creator_marcus_02",
+      "title": "Counter-Proposal Accepted! Project Active",
+      "message": "Pulse Commerce & Media accepted your terms for \"Autonomous EV Teaser Stills\". Project workspace is now active!",
+      "type": "agreement",
+      "link": "/projects",
+      "read": false,
+      "createdAt": "2026-10-12T18:13:40.911Z"
+    },
+    {
+      "id": "notif_1791828815381_z8n13",
+      "userId": "usr_brand_demo_01",
+      "title": "Counter-Proposal Received",
+      "message": "Marcus Chen submitted a counter-proposal of $1850 for \"Autonomous EV Teaser Stills\".",
+      "type": "counter_offer",
+      "link": "/invitations",
+      "read": false,
+      "createdAt": "2026-10-12T18:13:35.381Z"
+    },
+    {
+      "id": "notif_1791828803870_1in49",
+      "userId": "usr_creator_marcus_02",
+      "title": "New Campaign Invitation",
+      "message": "Pulse Commerce & Media invited you to collaborate on \"Autonomous EV Teaser Stills\". Budget: $1600 USD.",
+      "type": "invitation",
+      "link": "/invitations",
+      "read": false,
+      "createdAt": "2026-10-12T18:13:23.870Z"
+    },
+    {
+      "id": "notif_seed_01",
+      "userId": "usr_brand_demo_01",
+      "title": "Project Completed Successfully",
+      "message": "Project \"SS26 Mineral Clay Skincare Commercial Visuals\" has been marked as completed.",
+      "type": "approval",
+      "link": "/projects",
+      "read": true,
+      "createdAt": "2026-09-30T18:03:45.317Z"
+    },
+    {
+      "id": "notif_seed_02",
+      "userId": "usr_creator_elena_01",
+      "title": "New 5-Star Review Received",
+      "message": "Pulse Commerce & Media left a 5-star review for your recent project!",
+      "type": "review",
+      "link": "/reviews",
+      "read": true,
+      "createdAt": "2026-10-01T18:03:45.317Z"
+    }
+  ]
+}
